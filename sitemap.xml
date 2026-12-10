@@ -1,23 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://creative-stem-modules.vercel.app/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://creative-stem-modules.vercel.app/tutorial/tutorial.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://creative-stem-modules.vercel.app/</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/ka/</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/tutorial/tutorial.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial.html"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/ka/tutorial/tutorial.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial.html"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-sound.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-sound.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-sound.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-sound.html"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-motion.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html"/></url>
+  <url><loc>https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-motion.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html"/><xhtml:link rel="alternate" hreflang="ka" href="https://creative-stem-modules.vercel.app/ka/tutorial/tutorial-motion.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://creative-stem-modules.vercel.app/tutorial/tutorial-motion.html"/></url>
 </urlset>
