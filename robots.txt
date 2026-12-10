@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://creative-stem-modues.vercel.app/sitemap.xml
+Sitemap: https://creative-stem-modules.vercel.app/sitemap.xml
