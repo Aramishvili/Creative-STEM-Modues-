@@ -32,7 +32,7 @@ const translations = {
     stepDone: '🎉 Done! Your LEDs now blink with sound.',
     goToHomepage: '🏠 Go to Homepage',
     nextStep: 'Next Step ➡️',
-    soundTutorialTitle: '🎤 Sound & Light Tutorial',
+    soundTutorialTitle: 'Arduino Sound Sensor Tutorial: Sound-Activated LEDs',
     soundTutorialSubtitle: 'Learn to make LEDs blink with sound using a microphone module!',
     sStep1: 'Step 1: Connect Arduino to your breadboard.',
     sStep2: 'Step 2: Insert the microphone module into the breadboard.',
@@ -40,7 +40,7 @@ const translations = {
     sStep4: 'Step 4: Add LEDs and resistors to the breadboard.',
     sStep5: 'Step 5: Upload the sample code in Arduino IDE.',
     sStepDone: '🎉 Done! Your LEDs now blink with sound.',
-    motionTutorialTitle: '👀 Motion Detector Tutorial',
+    motionTutorialTitle: 'Arduino PIR Motion Detector Tutorial',
     motionTutorialSubtitle: 'Build a smart motion detector that lights up when movement is detected!',
     mStep1Title: 'Step 1: Setup Your Workspace',
     mStep1Desc: 'Place your Arduino Uno and breadboard on a flat surface. Make sure you have all components ready.',
@@ -74,7 +74,7 @@ const translations = {
     stepDone: '🎉 მზადაა! თქვენი LED ნათურები ახლა ხმაზე ციმციმებენ.',
     goToHomepage: '🏠 მთავარ გვერდზე დაბრუნება',
     nextStep: 'შემდეგი ნაბიჯი ➡️',
-    soundTutorialTitle: '🎤 ხმის და სინათლის მოდულების ნაკრების ტუტორიალი',
+    soundTutorialTitle: 'Arduino-ს ხმის სენსორი: ხმაზე რეაგირებადი LED ნათურები',
     soundTutorialSubtitle: 'ისწავლეთ როგორ აანთოთ LED ნათურები ხმაზე - მიკროფონის მოდულის გამოყენებით!',
     sStep1: 'ნაბიჯი 1: დააკავშირეთ Arduino თქვენს დაფასთან.',
     sStep2: 'ნაბიჯი 2: ჩაამაგრეთ მიკროფონის მოდული დაფაზე.',
@@ -82,7 +82,7 @@ const translations = {
     sStep4: 'ნაბიჯი 4: დაამატეთ LED ნათურები და რეზისტორები დაფაზე.',
     sStep5: 'ნაბიჯი 5: ატვირთეთ კოდის ნიმუში Arduino IDE-ში.',
     sStepDone: '🎉 მზადაა! თქვენი LED ნათურები ახლა ხმაზე ციმციმებენ.',
-    motionTutorialTitle: '👀 მოძრაობის დეტექტორის ნაკრების ტუტორიალი',
+    motionTutorialTitle: 'Arduino-ს მოძრაობის დეტექტორი (PIR სენსორი)',
     motionTutorialSubtitle: 'ააწყეთ ჭკვიანი მოძრაობის დეტექტორი, რომელიც ნათურას აანთებს მოძრაობის აღმოჩენისას!',
     mStep1Title: 'ნაბიჯი 1: მოამზადეთ სამუშაო სივრცე',
     mStep1Desc: 'მოათავსეთ Arduino Uno და დაფა ბრტყელ ზედაპირზე. დარწმუნდით, რომ ყველა კომპონენტი მზად გაქვთ.',
@@ -106,6 +106,7 @@ const translations = {
 function applyLanguage(lang) {
   const t = translations[lang];
   if (!t) return;
+  document.documentElement.lang = lang;
 
   // Translate all elements with data-i18n attribute
   document.querySelectorAll('[data-i18n]').forEach((el) => {
