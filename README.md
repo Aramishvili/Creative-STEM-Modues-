@@ -3,7 +3,7 @@
 Interactive STEM website for kids and parents, built around Arduino learning kits.
 
 Live site:
-[https://creative-stem-modues.vercel.app/](https://creative-stem-modues.vercel.app/)
+[https://creative-stem-modules.vercel.app/](https://creative-stem-modules.vercel.app/)
 
 ## Project Overview
 
@@ -94,7 +94,7 @@ To deploy updates:
 
 Current canonical base URL:
 
-[https://creative-stem-modues.vercel.app/](https://creative-stem-modues.vercel.app/)
+[https://creative-stem-modules.vercel.app/](https://creative-stem-modules.vercel.app/)
 
 If the domain changes again, update these files:
 
