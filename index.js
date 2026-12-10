@@ -222,7 +222,7 @@ function applyLanguage(lang) {
 
 // Initialize on page load
 document.addEventListener('DOMContentLoaded', function () {
-  const savedLang = localStorage.getItem('preferred-lang') || 'en';
+  const savedLang = window.location.pathname.startsWith('/ka/') ? 'ka' : 'en';
   applyLanguage(savedLang);
 
   const toggle = document.getElementById('langToggle');
