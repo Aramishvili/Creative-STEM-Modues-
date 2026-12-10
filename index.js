@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
       }
 
       const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
       const targetElement = document.querySelector(targetId);
 
       if (targetElement) {
@@ -64,8 +65,8 @@ const translations = {
     parents: 'Parents',
     downloads: 'Downloads',
     order: 'Order Now',
-    heroTitle: 'Spark Creativity with Electronics!',
-    heroSubtitle: 'Fun, safe, and educational Arduino kits for future inventors. No coding required to start!',
+    heroTitle: 'Arduino & STEM Electronics Kits for Kids',
+    heroSubtitle: 'Build and explore sound and motion sensor projects with beginner-friendly Arduino kits and guided tutorials.',
     heroBtn: 'Explore Kits',
     kitsTitle: 'Our Kits for Kids',
     kitsSubtitle: 'Everything needed to build, learn, and play.',
@@ -84,6 +85,8 @@ const translations = {
     optionSoundKit: 'Sound Kit',
     optionMotionKit: 'Motion Detector Kit',
     viewTutorial: 'View Tutorial',
+    viewSoundTutorial: 'Sound & Light Tutorial',
+    viewMotionTutorial: 'Motion Detector Tutorial',
     buyNow: 'Buy Now',
     newBadge: 'New',
     motionKitTitle: '👀 Motion Detector Kit',
@@ -146,6 +149,8 @@ const translations = {
     optionSoundKit: 'ხმის სენსორის ნაკრები',
     optionMotionKit: 'მოძრაობის დეტექტორის ნაკრები',
     viewTutorial: 'ტუტორიალის ნახვა',
+    viewSoundTutorial: 'ხმისა და სინათლის გაკვეთილი',
+    viewMotionTutorial: 'მოძრაობის დეტექტორის გაკვეთილი',
     buyNow: 'ყიდვა',
     newBadge: 'ახალი',
     motionKitTitle: '👀 მოძრაობის დეტექტორის ნაკრები',
@@ -187,6 +192,7 @@ const translations = {
 function applyLanguage(lang) {
   const t = translations[lang];
   if (!t) return;
+  document.documentElement.lang = lang;
 
   const currentYear = new Date().getFullYear();
 
